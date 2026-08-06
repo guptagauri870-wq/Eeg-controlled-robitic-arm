@@ -1,7 +1,7 @@
 # EEG Controlled Robotic Arm
 
 ## Project Overview
-This project demonstrates an EEG-controlled robotic arm using ESP32 and BioAmp EXG sensors. Brain signals are processed to control the movement of servo motors.
+This project demonstrates an EEG-controlled robotic arm using an ESP32 and BioAmp EXG sensor. The EEG signal is used to control the movement of servo motors.
 
 ## Components Used
 - ESP32
@@ -13,17 +13,18 @@ This project demonstrates an EEG-controlled robotic arm using ESP32 and BioAmp E
 
 ## Software Used
 - Arduino IDE
-- MATLAB
 - GitHub
 
+## Programming Language
+- Arduino C++
+
 ## Features
-- Brain signal acquisition
-- EEG signal processing
-- Robotic arm movement
-- Real-time control using ESP32
+- EEG signal acquisition
+- Servo motor control
+- Smooth robotic arm movement
 
 ## Applications
-- Healthcare
-- Prosthetic Arm Control
 - Brain-Computer Interface (BCI)
-- Research and Education
+- Healthcare
+- Robotics
+  
